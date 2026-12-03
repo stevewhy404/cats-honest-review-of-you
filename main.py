@@ -8,7 +8,7 @@ the 3am zoomies policy. Deterministic, stdlib only, no network.
 
 import os
 
-REVIEW = "One star. The food is late, the bedroom door stays shut, and my warm laptop keeps getting sat on by the staff."
+REVIEW = "One star. The food is late, the door stays shut, and my 3am zoomies are the only thing here that runs on time."
 
 
 def main() -> None:

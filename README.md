@@ -8,9 +8,9 @@ Entry for [One Line Only: Your Cat's Honest Review of You](https://make.fun/boun
 
 ## The review
 
-> One star. The food is late, the bedroom door stays shut, and my warm laptop keeps getting sat on by the staff.
+> One star. The food is late, the door stays shut, and my 3am zoomies are the only thing here that runs on time.
 
-113 characters. One concrete detail after another (late food, a shut bedroom door, a warm laptop claimed as a bed), and the twist is the last clause: the cat is not the one sitting on the laptop — the staff is.
+110 characters. One concrete detail after another (late food, a shut bedroom door, the 3am zoomies), and the twist is the last clause: the zoomies — the cat's own chaos — are the only thing in the house that runs on time, which says everything about the staff's food service.
 
 ## How it works
 
